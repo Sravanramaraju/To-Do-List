@@ -1,0 +1,167 @@
+#heading {
+  text-align: center;
+  background-color: red;
+  color: yellow;
+  margin-bottom: 0;
+  border: 2px solid black;
+}
+hr {
+  margin: 0;
+}
+#header {
+  text-align: center;
+  margin-top: 15px;
+  border: 2px solid black;
+  background-color: #de0060;
+  height: 100px;
+}
+#insideHeader {
+  height: fit-content;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+#header label {
+  font-weight: bolder;
+  font-size: 25px;
+}
+#taskBar {
+  text-align: center;
+  width: 600px;
+  height: 40px;
+  border: 3px solid black;
+  font-size: 15px;
+  font-weight: bold;
+}
+#addTask {
+  border-radius: 20px;
+  font-weight: bold;
+  width: 100px;
+  height: 30px;
+  color: white;
+  background-color: green;
+  margin-left: 20px;
+  border: 3px solid black;
+  padding: 0;
+  font-size: 16px;
+}
+#main {
+  margin-top: 15px;
+  min-height: 500px;
+  margin-top: 15px;
+  border: 2px solid black;
+  background-color: #b66400;
+}
+#container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  height: fit-content;
+}
+#containerHeading {
+  text-align: center;
+  border: 2px solid black;
+  margin: 5px 5px 5px 5px;
+  background-color: white;
+}
+#pendingList {
+  margin-top: 50px;
+  min-height: 400px;
+  width: 700px;
+  border: 3px solid black;
+  background-color: grey;
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+}
+#completedList {
+  margin-top: 50px;
+  min-height: 400px;
+  width: 700px;
+  border: 3px solid black;
+  background-color: grey;
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+}
+.innerLabel {
+  margin-top: 14px;
+  margin-bottom: 14px;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+.taskDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 5px 5px 5px;
+  border: 2px solid black;
+  background-color: #aa318a;
+  min-height: 50px;
+}
+.completedDiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px 5px 5px 5px;
+  border: 2px solid black;
+  background-color: #684a93;
+  min-height: 50px;
+}
+.deleteBtn {
+  height: 35px;
+  min-width: 75px;
+  margin-right: 10px;
+  border-radius: 12px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  border: 2px solid black;
+  margin-top: 7px;
+  margin-bottom: 7px;
+  align-items: center;
+}
+footer {
+  margin-top: 15px;
+  height: 400px;
+  border: 3px solid black;
+  background-color: #2f4858;
+  color: white;
+  font-size: 17px;
+}
+.completedLabel {
+  margin-top: 14px;
+  margin-bottom: 14px;
+  margin-left: 25px;
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  text-decoration: line-through;
+}
+#footerContainer1 {
+  margin-top: 60px;
+  display: inline-block;
+  border-right: 3px solid white;
+  height: 250px;
+  width: 400px;
+  color: white;
+  font-weight: bold;
+}
+#footerContainer2 {
+  /* vertical-align: top; remember how it is used becuz baseline alignment of inline block elements */
+  margin-top: 60px;
+  display: inline-block;
+  height: 250px;
+  margin-left: 100px;
+}
+.checkBox {
+  height: 20px;
+  width: 20px;
+  border: 2px solid white;
+}
